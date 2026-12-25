@@ -118,6 +118,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) | Decode 88 Japanese tea tin and packaging kanji terms, origin seals, and Reiwa dates in the browser with no sign-up |
 | [Zubaer Tools](https://tools.zubaer.com/) | 114 free browser tools for images, PDFs, maths and website checks, no sign-up, no ads, files stay on your device |
 | [Toolio](https://toolio.pongvn.com/) | 190+ free browser tools for PDFs, images, video and audio, no sign-up, no watermark, most run on your device |
+| [Zetrenoid](https://zetrenoid.com/) | 13 free browser tools for data files: clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite in the browser, files stay on your device, no sign-up |
 
 ## Related Lists
 
